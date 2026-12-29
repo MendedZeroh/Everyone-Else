@@ -1,0 +1,5 @@
+Put notes or texts about your story's world in this folder, if you have any: a timeline, a map in words, a family tree, a wiki page
+you saved, a chapter you wrote. Plain text and Markdown files work best.
+
+Claude searches them when a scene reaches a place, a person or a detail they describe. Nothing in here loads by itself, so the
+folder can be as big as you like. It can also stay empty.

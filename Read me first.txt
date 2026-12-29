@@ -1,0 +1,73 @@
+EVERYONE ELSE
+=============
+A roleplay engine for Claude Code. Free and fan-made, not an Anthropic product.
+
+This folder turns Claude into the narrator of a roleplay. You play one or more characters and write what they do and say. Claude
+plays everyone else, and the world. It works for any story: a book or a show you know, a time in history, or a world of your own.
+
+It never writes your characters for you. It remembers what happened from one chat to the next. It keeps track of who knows what.
+And it rolls dice behind the scenes, so the replies don't all come out the same shape.
+
+
+WHAT YOU NEED
+
+- The Claude app for Windows or Mac, and a plan that includes Claude Code. The free plan doesn't.
+- Python 3.9 or newer, for the small scripts that run the dice and the memory. It's free: python.org/downloads, or the Microsoft
+  Store on Windows. (On Windows, the big button on that page says "Python install manager". That's the right one.) If you aren't
+  sure you have it, just start. Claude checks, and tells you. On a Mac, a window from Apple may offer to install the "command line
+  developer tools". That's how a Mac gets Python: click Install, wait, and tell Claude.
+
+
+HOW TO START
+
+1. Unzip the file you downloaded. On Windows, right-click it, choose Extract All and keep the place it suggests. On a Mac,
+   double-click it. Then take the folder this file is in, move it to a place where it can stay, such as your Documents, and give
+   it any name you like. Keep the zip, in case you want another story.
+2. Open the Claude app and go to the Code tab. In the row by the text box, choose Local as the place to run. Click the folder
+   button next to it, choose "Open folder", and pick the folder from step 1: the one this file is in. If the app asks whether you
+   trust the folder, say yes.
+3. Write "Set up my game and switch its scripts on" and send it. The app may ask you to allow a command, right away and once more
+   at the end: that's Claude switching the scripts on, and later checking them. In between it asks what your story is about and
+   fills in the files. It takes a few minutes.
+4. When Claude says you're ready, start a new chat with the "+ New" button on the left, still in the Code tab and with the same
+   folder. The app's ordinary New chat doesn't know the game. Then play.
+
+
+HOW TO PLAY
+
+- Write what your characters do, say and, if you like, think. Nobody in the story can hear thoughts.
+- Anything in ((double brackets)) is you talking to Claude, not part of the story. A message that begins with them, such as
+  ((What does she know?)), gets an answer and no story. To steer the next reply, put the note at the end:
+  Anna sits down. ((Slow down here.))
+- When a scene is over, write ((Record this scene)). Then start a new chat for the next one. That keeps the memory sharp.
+- You can stop at any time, in the middle of a scene too. Go on later in the same chat or in a new one: Claude still has the last
+  exchanges.
+- If a reply isn't right, write ((REDO: and what to change)). Or ((another take)) for a fresh one.
+- You can play in any language. Only the commands stay in English. They're all in Commands.md, and you don't need them to begin.
+
+
+WHAT'S IN HERE
+
+- Setting.md        your story's world and your characters. Change it whenever you like. It counts from the next chat on.
+- story             what has happened, and Claude's own notes on it, with the other characters' secrets and plans. Read and correct
+                    what you like, but it can spoil surprises, notebook.md most of all.
+- characters        sheets for important people, if your story needs them.
+- References        your own notes about the world, if you have any.
+- Commands.md       everything you can type.
+- CLAUDE.md and the folder .claude (a Mac hides it) hold the rules and the scripts. You don't have to touch them.
+- "Story backups" turns up later. A copy of the story goes in there each time you record a scene.
+
+Files that end in .md are plain text. Open them with Notepad or TextEdit, or ask Claude to show you one: ((Show me Commands.md))
+
+
+GOOD TO KNOW
+
+- One folder is one story. For another story, unzip a fresh copy somewhere else and give its folder another name. Never unzip over
+  a story you've played: that empties its memory.
+- To try something and be able to go back, copy the folder first. Then go on in a new chat.
+- Everyone's words have a color. The colors are made for the app's dark look and are hard to read on a light one. In the terminal
+  they show as code, so use the app, or tell Claude during the setup, and it turns them off.
+- If a reply ends with a note that the turn hook didn't run, Python has probably moved. Write ((SETUP)) and Claude mends it.
+- The story lives in this folder, on your own computer. What Claude reads of it goes to Claude, like anything else you type.
+- The scripts in .claude/hooks are plain Python, and you can read them. They read this folder and the chat's own record, write only
+  in this folder, and never go online.

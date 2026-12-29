@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.jpg binary
+
+# These are for the GitHub page only, so Download ZIP leaves them out.
+README.md export-ignore
+.gitattributes export-ignore
+.github export-ignore

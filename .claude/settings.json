@@ -1,0 +1,10 @@
+{
+  "outputStyle": "Narrator",
+  "permissions": {
+    "allow": [
+      "Edit(/story/**)",
+      "Edit(/characters/**)",
+      "Edit(/Setting.md)"
+    ]
+  }
+}
